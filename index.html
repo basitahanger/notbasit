@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Maleeha — Level 20 Unlocked ♡</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>🍓</text></svg>">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<button id="music" type="button" aria-label="Play music" aria-pressed="false">♪</button>
+
+<main id="home" class="screen">
+  <header><h1 id="heading"></h1><p id="subtitle"></p></header>
+  <div class="cake"><img src="assets/images/cake.svg" alt="Pixel art strawberry birthday cake with 20 candles"></div>
+  <p id="bubble" role="status" aria-live="polite"></p>
+  <div id="arena"><button id="chase" type="button" class="btn"></button></div>
+  <div id="progress"><span aria-hidden="true" id="hearts"></span><span id="count"></span></div>
+</main>
+
+<section id="reveal" class="screen" hidden>
+  <p id="line" aria-live="polite"></p>
+  <button id="next" type="button" class="btn">Next</button>
+</section>
+
+<section id="mail" class="screen" hidden>
+  <h2>♡ YOU’VE GOT MAIL ♡</h2>
+  <p>A little something for you, <span id="who"></span>.</p>
+  <button id="envelope" type="button" aria-label="Open your birthday letter">
+    <span class="back"></span><span class="sheet"></span><span class="pocket"></span><span class="flap"></span><span class="seal">♥</span>
+  </button>
+  <p>Tap to open</p>
+</section>
+
+<section id="letter" class="screen" hidden>
+  <article tabindex="-1">
+    <h2 id="greeting"></h2>
+    <figure><img id="photo" alt="Photo of Maleeha"><figcaption id="caption"></figcaption></figure>
+    <div id="body"></div>
+    <p id="signature"></p>
+  </article>
+  <p id="ending"></p>
+  <button id="replay" type="button">Replay the little game</button>
+</section>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
